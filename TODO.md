@@ -1,0 +1,1 @@
+- [x] Update README.md with project-specific content including description, features, installation, and usage for GalleryApp.
